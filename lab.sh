@@ -62,7 +62,7 @@ lab2_memory(){
     ps aux --sort=-%mem | head -11
     echo ""
 
-    echo -e "{GREEN}Exercise:${NC} Run 'top -o %MEM' and press 'q' to exit"
+    echo -e "${GREEN}Exercise:${NC} Run 'top -o %MEM' and press 'q' to exit"
     echo "Look for processes using >10% memory"
     echo ""
 }
@@ -73,7 +73,7 @@ lab3_io(){
     echo ""
 
     if ! command -v iostat &> /dev/null; then
-        echo -e "${RED}iostat not found!&{NC}"
+        echo -e "${RED}iostat not found!&\${NC}"
         echo "Then run this lab again"
         echo ""
         return
